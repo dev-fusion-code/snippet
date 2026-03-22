@@ -1,0 +1,12 @@
+# Compiled binary
+snippet
+
+# Data files
+snippets.txt
+snippets.tmp
+
+# Exported backups
+*.bak
+
+# macOS
+.DS_Store
